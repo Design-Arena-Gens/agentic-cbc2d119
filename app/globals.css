@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --background: #060708;
+  --background-alt: #0b0e11;
+  --accent: #f3ba2f;
+  --accent-strong: #f5c94f;
+  --text-primary: #f7f7f7;
+  --text-muted: #c4c9d4;
+  --surface: rgba(20, 24, 29, 0.92);
+  --success: #2dd881;
+  --error: #ff5a5f;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--text-primary);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  min-height: 100vh;
+  background:
+      radial-gradient(circle at top left, rgba(243, 186, 47, 0.18), transparent 45%),
+      radial-gradient(circle at bottom right, rgba(243, 186, 47, 0.12), transparent 40%),
+      linear-gradient(135deg, var(--background), var(--background-alt));
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(243, 186, 47, 0.75);
+  outline-offset: 2px;
+}
